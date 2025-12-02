@@ -1,0 +1,51 @@
+# =========================
+# NODE / MERN COMMON
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# ENV FILES (SECURITY)
+# =========================
+.env
+backend/.env
+admin/.env
+frontend/.env
+
+# =========================
+# BUILD / DIST
+# =========================
+dist/
+build/
+admin/build/
+frontend/build/
+
+# =========================
+# VITE / REACT
+# =========================
+.vite/
+
+# =========================
+# SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# EDITOR FILES
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# LOG FILES
+# =========================
+logs/
+*.log
+
+# =========================
+# OPTIONAL CACHE
+# =========================
+.cache/
